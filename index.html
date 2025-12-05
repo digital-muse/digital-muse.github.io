@@ -1,13 +1,226 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <title>DigitalMuse • AI Tools</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DigitalMuse • AI & Automation Tools</title>
+  <meta name="description" content="Lightweight AI & automation utilities for finance and accounting. Download the GST 2B → Tally Import Tool." />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg: #0b0d12;
+      --card:#121622;
+      --muted:#9aa3b2;
+      --text:#e8edf5;
+      --brand:#4f8cff;
+      --brand-2:#22c55e;
+      --ring: 0 0 0 3px rgba(79,140,255,.25);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --radius-sm:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b0d12 0%,#0d1220 100%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.3px}
+    .logo-badge{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),#7aa8ff 60%,#a5bfff)}
+    .pill{display:inline-flex;gap:8px;align-items:center;background:rgba(79,140,255,.12);border:1px solid rgba(79,140,255,.25);padding:6px 10px;border-radius:999px;color:#cfe0ff;font-size:12px}
+    .hero{padding:32px 0 12px}
+    h1{font-size: clamp(28px,4vw,44px);line-height:1.15;margin:14px 0 10px}
+    .sub{color:var(--muted);max-width:800px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
+    .btn{padding:12px 18px;border-radius:12px;border:1px solid transparent;font-weight:700;display:inline-flex;align-items:center;gap:10px;box-shadow:var(--shadow);transition:.18s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+    .btn:focus-visible{outline:none;box-shadow:var(--ring)}
+    .btn-primary{background:var(--brand)}
+    .btn-success{background:var(--brand-2)}
+    .btn-ghost{background:transparent;border-color:#2a3346}
+    .cards{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:28px}
+    .card{grid-column:span 12;background:var(--card);border:1px solid #1c2537;border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow)}
+    .card h3{margin:6px 0 8px;font-size:18px}
+    .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:8px}
+    .kpi{background:#0e1320;border:1px solid #1c2537;border-radius:var(--radius-sm);padding:14px}
+    .kpi b{font-size:22px;display:block}
+    .section-title{margin:34px 0 8px;font-size:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .feature{background:var(--card);border:1px solid #1c2537;border-radius:var(--radius-sm);padding:16px}
+    .feature h4{margin:6px 0 6px}
+    .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .step{background:#0e1320;border:1px solid #1c2537;border-radius:var(--radius-sm);padding:16px}
+    .code{background:#0a0f1d;border:1px dashed #20304a;border-radius:10px;padding:12px;overflow:auto;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;color:#dbe8ff}
+    .notice{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.28);color:#c9f7d9;border-radius:12px;padding:12px}
+    .danger{background:rgba(239,68,68,.08);border:1px solid rgba(239,68,68,.28);color:#ffd9d9;border-radius:12px;padding:12px}
+    .faq details{background:var(--card);border:1px solid #1c2537;border-radius:12px;padding:12px}
+    .faq summary{cursor:pointer;font-weight:700}
+    footer{margin:36px 0 16px;color:#8b94a8;font-size:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .tag{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;border:1px solid #24314a;background:#0e1320;color:#c4cee4;font-size:12px}
+    .divider{height:1px;background:#1d2740;margin:24px 0}
+  </style>
 </head>
 <body>
-  <h1>Welcome to DigitalMuse</h1>
-  <p>Download my 2B to Tally Import Tool below.</p>
+  <div class="container">
+    <!-- Nav -->
+    <div class="nav">
+      <div class="logo">
+        <div class="logo-badge" aria-hidden="true"></div>
+        DigitalMuse
+      </div>
+      <div class="pill">Indie tools • No-nonsense automation</div>
+    </div>
 
-  <a href="YOUR_GUMROAD_LINK_HERE">Buy Now (₹349)</a>
-  <br><br>
-  <a href="DOWNLOAD_LINK_HERE">Download Demo Version (Free)</a>
+    <!-- Hero -->
+    <section class="hero">
+      <h1>GST 2B → Tally Import Tool</h1>
+      <p class="sub">
+        A lightweight utility that converts your monthly GSTR-2B JSON into clean vouchers for Tally.
+        Built for accountants, operators, and small CA firms who want speed without subscriptions.
+      </p>
+      <div class="cta">
+        <a class="btn btn-primary" href="YOUR_GUMROAD_LINK_HERE">Buy Now (₹349 launch)</a>
+        <a class="btn btn-success" href="YOUR_DEMO_DOWNLOAD_LINK_HERE">Download Demo (Free)</a>
+        <a class="btn btn-ghost" href="#features">See Features</a>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><b>10–20 hrs</b>saved per month on voucher prep</div>
+        <div class="kpi"><b>Zero</b> subscriptions • one-time purchase</div>
+        <div class="kpi"><b>As-is</b> tool with 7-day basic support</div>
+      </div>
+    </section>
+
+    <!-- Product cards -->
+    <section id="features" class="cards">
+      <div class="card">
+        <h3>What it does</h3>
+        <div class="grid-3">
+          <div class="feature">
+            <h4>✅ Imports 2B JSON</h4>
+            <p>Parses standard GSTR-2B JSON and prepares purchase/ITC vouchers aligned to Tally voucher rules.</p>
+          </div>
+          <div class="feature">
+            <h4>✅ Auto-ledger handling</h4>
+            <p>Creates missing ledgers (GST ledgers, suppliers) using safe naming rules so nothing clashes.</p>
+          </div>
+          <div class="feature">
+            <h4>✅ Bulk months</h4>
+            <p>Drop multiple months’ JSON files for batch processing. Exports clean Excel ready for import.</p>
+          </div>
+          <div class="feature">
+            <h4>✅ Error checks</h4>
+            <p>Validations for GSTIN/amount mismatches; flags rows needing manual review.</p>
+          </div>
+          <div class="feature">
+            <h4>✅ Reports</h4>
+            <p>Summary sheets for ITC totals, supplier-wise lists, and exceptions.</p>
+          </div>
+          <div class="feature">
+            <h4>✅ Works offline</h4>
+            <p>No cloud, no signup. Runs locally on your Windows PC.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Pricing</h3>
+        <div class="grid-3">
+          <div class="feature">
+            <h4>Demo — Free</h4>
+            <ul>
+              <li>Single-month test</li>
+              <li>Limited vouchers</li>
+              <li>For evaluation</li>
+            </ul>
+            <p><a class="btn btn-success" href="YOUR_DEMO_DOWNLOAD_LINK_HERE">Get Demo</a></p>
+          </div>
+          <div class="feature">
+            <h4>Standard — ₹349 (launch)</h4>
+            <ul>
+              <li>Full import + export</li>
+              <li>Bulk months</li>
+              <li>Auto-ledger create</li>
+              <li>Excel outputs</li>
+            </ul>
+            <p><a class="btn btn-primary" href="YOUR_GUMROAD_LINK_HERE">Buy Standard</a></p>
+          </div>
+          <div class="feature">
+            <h4>Business — ₹999</h4>
+            <ul>
+              <li>Multi-user license</li>
+              <li>Priority WhatsApp support</li>
+              <li>Updates for 12 months</li>
+            </ul>
+            <p><a class="btn btn-ghost" href="#contact">Contact for Business</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>How it works</h3>
+        <div class="how">
+          <div class="step">
+            <b>1) Download</b><br/>
+            Get the EXE/ZIP and extract anywhere on your Windows PC.
+          </div>
+          <div class="step">
+            <b>2) Select 2B JSON</b><br/>
+            Choose one or multiple monthly JSON files from the GST portal.
+          </div>
+          <div class="step">
+            <b>3) Generate</b><br/>
+            The tool validates, groups entries, and prepares import-ready Excel.
+          </div>
+          <div class="step">
+            <b>4) Import into Tally</b><br/>
+            Use the provided Excel/Tally import steps. Done.
+          </div>
+        </div>
+        <div class="code" style="margin-top:12px">
+          Tip: Keep a separate folder per GSTIN and month (e.g., <code>./ACME_GSTIN/2025-11/2B.json</code>) for neat batch runs.
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Support & Policy</h3>
+        <div class="notice">
+          <b>As-is, low-cost tool.</b> Basic support for 7 days after purchase via email/WhatsApp (business hours).
+        </div>
+        <div class="danger" style="margin-top:10px">
+          <b>Disclaimer:</b> Built for the standard GSTR-2B JSON. If the government changes formats or Tally APIs, updates may be delayed or unavailable in the Standard plan.
+        </div>
+      </div>
+
+      <div class="card faq">
+        <h3>FAQ</h3>
+        <details open>
+          <summary>Does it need internet?</summary>
+          <div>No. It runs locally. Internet only for downloading the app and updates.</div>
+        </details>
+        <br/>
+        <details>
+          <summary>Refunds?</summary>
+          <div>Since a demo is provided, purchases are generally non-refundable except in case of download issues.</div>
+        </details>
+        <br/>
+        <details>
+          <summary>What about data privacy?</summary>
+          <div>All processing happens on your machine. The tool does not upload data anywhere.</div>
+        </details>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <footer id="contact">
+      <div>© <span id="y"></span> DigitalMuse — Indie AI & Automation Tools</div>
+      <div class="tag">Contact: <a href="mailto:youremail@example.com">&nbsp;youremail@example.com</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // Year in footer
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
